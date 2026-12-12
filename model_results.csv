@@ -1,0 +1,3 @@
+model,roc_auc,pr_auc,top10pct_precision
+Logistic Regression,0.787,0.808,0.885
+Random Forest,0.793,0.812,0.885
