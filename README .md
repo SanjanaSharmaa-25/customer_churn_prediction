@@ -62,12 +62,12 @@ The 10% of customers ranked most at risk were 88.5% actual churners, compared wi
 **Page 1: Business Overview**
 KPI cards (revenue, customers, orders, average order value, repeat rate), monthly revenue trend, revenue concentration (Pareto), top countries, active customers per month and a year slicer.
 
-![Business Overview](images/page1_business_overview.png)
+![Business Overview](images/page1_dashboard.png)
 
 **Page 2: Churn Risk**
 Customers by risk tier, features associated with churn, model comparison and the top 10 customers by estimated revenue at risk, with a risk-tier slicer.
 
-![Churn Risk](images/page2_churn_risk.png)
+![Churn Risk](images/page2_dashboard.png)
 
 The Power BI file is in `powerbi/churn_dashboard.pbix`. Download it and open it with Power BI Desktop.
 
